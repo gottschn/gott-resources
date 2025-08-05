@@ -1,0 +1,125 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #0f1115;
+  color: #e2e6ed;
+  padding: 2rem;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  font-size: 2.2rem;
+  color: #73f77a;
+  text-shadow: 0 2px 8px #1a1d23;
+  max-width: 95vw;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.section {
+  margin: 2rem auto;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #2a2e38;
+  background: #1a1d23;
+  box-shadow: 0 4px 24px #0002;
+  transition: box-shadow 0.3s;
+  width: 800px;
+  max-width: 95vw;
+}
+.section.open {
+  box-shadow: 0 8px 32px #19301a;
+}
+
+.section-header {
+  background: #1f222b;
+  padding: 0.5rem 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: background 0.3s;
+  font-size: 1rem;
+  font-weight: 500;
+  min-height: 36px;
+}
+.section-header:hover {
+  background: #2a2d38;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.section-content {
+  display: none;
+  animation: fade 0.3s ease-in-out;
+}
+.section.open .section-content {
+  display: block;
+}
+
+.menu-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 0.5rem;
+}
+.menu-table th, .menu-table td {
+  padding: 0.8rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #2a2e38;
+}
+.menu-table th {
+  background: #181b22;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  color: #aaa;
+}
+
+.tag {
+  display: inline-block;
+  padding: 0.25rem 0.6rem;
+  font-size: 0.75rem;
+  border-radius: 12px;
+  margin: 0.1rem;
+  font-weight: bold;
+  color: white;
+  transition: transform 0.2s;
+  box-shadow: 0 2px 8px #0002;
+}
+.tag:hover {
+  transform: scale(1.1);
+}
+
+.React { background: #61dafb; color: #000; }
+.UI { background: #00d8d8; }
+.Front { background: #ff4081; }
+.Tool { background: #ffa726; }
+.Auth { background: #ab47bc; }
+.DB { background: #66bb6a; }
+.Back-End { background: #ff9800; }
+.Frameworks { background: #7e57c2; }
+.Mobile { background: #009688; }
+.Design { background: #e91e63; }
+.Management { background: #607d8b; }
+.Forums { background: #00bcd4; }
+
+a {
+  color: #73f77a;
+  text-decoration: none;
+  font-weight: 500;
+}
+a:hover {
+  text-decoration: underline;
+  color: #fff;
+}
+
+@keyframes fade {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

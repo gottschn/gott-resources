@@ -1,0 +1,130 @@
+{
+    "cardsData": [
+        {
+            "category": "extensions",
+            "badge": "Extensiones",
+            "title": "VS Code Extensions",
+            "desc": "Extensiones populares para Visual Studio Code.",
+            "url": "https://marketplace.visualstudio.com/"
+        },
+        {
+            "category": "extensions",
+            "badge": "Extensiones",
+            "title": "Chrome Extensions",
+            "desc": "Extensiones útiles para desarrolladores en Chrome.",
+            "url": "https://chrome.google.com/webstore/category/extensions"
+        },
+        {
+            "category": "frontend",
+            "badge": "Front-End",
+            "title": "React",
+            "desc": "Librería para construir interfaces de usuario.",
+            "url": "https://react.dev/"
+        },
+        {
+            "category": "frontend",
+            "badge": "Front-End",
+            "title": "Vue.js",
+            "desc": "Framework progresivo para construir interfaces.",
+            "url": "https://vuejs.org/"
+        },
+        {
+            "category": "ui",
+            "badge": "UI",
+            "title": "Material UI",
+            "desc": "Componentes React listos y personalizables.",
+            "url": "https://mui.com/"
+        },
+        {
+            "category": "ui",
+            "badge": "UI",
+            "title": "Ant Design",
+            "desc": "Framework de componentes UI para React.",
+            "url": "https://ant.design/"
+        },
+        {
+            "category": "design",
+            "badge": "Design",
+            "title": "Figma",
+            "desc": "Diseña interfaces colaborativamente desde el navegador.",
+            "url": "https://figma.com/"
+        },
+        {
+            "category": "design",
+            "badge": "Design",
+            "title": "Adobe XD",
+            "desc": "Herramienta de diseño y prototipado de interfaces.",
+            "url": "https://www.adobe.com/products/xd.html"
+        },
+        {
+            "category": "backend",
+            "badge": "Back-End",
+            "title": "Node.js",
+            "desc": "Entorno de ejecución para JavaScript en el servidor.",
+            "url": "https://nodejs.org/"
+        },
+        {
+            "category": "backend",
+            "badge": "Back-End",
+            "title": "Express",
+            "desc": "Framework minimalista para Node.js.",
+            "url": "https://expressjs.com/"
+        },
+        {
+            "category": "frameworks",
+            "badge": "Frameworks",
+            "title": "Next.js",
+            "desc": "Framework React para aplicaciones web modernas.",
+            "url": "https://nextjs.org/"
+        },
+        {
+            "category": "frameworks",
+            "badge": "Frameworks",
+            "title": "Angular",
+            "desc": "Framework robusto para aplicaciones web.",
+            "url": "https://angular.io/"
+        },
+        {
+            "category": "mobile",
+            "badge": "Mobile",
+            "title": "React Native",
+            "desc": "Framework para apps móviles con React.",
+            "url": "https://reactnative.dev/"
+        },
+        {
+            "category": "mobile",
+            "badge": "Mobile",
+            "title": "Flutter",
+            "desc": "Framework de Google para apps móviles multiplataforma.",
+            "url": "https://flutter.dev/"
+        },
+        {
+            "category": "management",
+            "badge": "Management",
+            "title": "Trello",
+            "desc": "Organiza tus proyectos y tareas visualmente.",
+            "url": "https://trello.com/"
+        },
+        {
+            "category": "management",
+            "badge": "Management",
+            "title": "Jira",
+            "desc": "Gestión avanzada de proyectos y equipos.",
+            "url": "https://www.atlassian.com/software/jira"
+        },
+        {
+            "category": "forums",
+            "badge": "Forums",
+            "title": "Stack Overflow",
+            "desc": "Comunidad de preguntas y respuestas para programadores.",
+            "url": "https://stackoverflow.com/"
+        },
+        {
+            "category": "forums",
+            "badge": "Forums",
+            "title": "Dev.to",
+            "desc": "Foro y comunidad para desarrolladores.",
+            "url": "https://dev.to/"
+        }
+    ]
+}
